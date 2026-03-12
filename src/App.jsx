@@ -1,22 +1,22 @@
 import React from 'react'
-import Header from './components/header/Header'
+import NavigationBar from './components/header/Header'
 
 import { Route, Routes } from 'react-router-dom'
-import Categories from './components/categories/Categories'
+import ProductGallery from './components/categories/ProductGallery'
 import Home from './home/Home'
-import Footer from './components/footer/Footer'
+import SiteFooter from './components/footer/Footer'
 
 
 const App = () => {
   return (
     <div>
-      <Header/>
+      <NavigationBar/>
     
       <Routes>
          <Route path='/' element={<Home/>}/>
-        <Route path='/categories' element={<Categories/>} />
+        <Route path='/products' element={<ProductGallery/>} />
       </Routes>
-      <Footer/>
+      <SiteFooter/>
     </div>
   )
 }

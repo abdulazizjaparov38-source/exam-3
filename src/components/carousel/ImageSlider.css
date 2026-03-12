@@ -5,7 +5,7 @@
   height:300px;
   border-radius:12px;
   overflow:hidden;
-  /* z-index: -1; */
+
 }
 
 .slide{
@@ -52,4 +52,15 @@
 .swiper-button-next:after,
 .swiper-button-prev:after{
   font-size:18px;
+}
+
+.slider-status {
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  color: #555;
+}
+
+.slider-status.error {
+  color: #c00;
 }

@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom'; 
-import './Header.css';
+import './Navigation.css';
 import { HiOutlineMenuAlt2 } from "react-icons/hi";
 import { IoSearchOutline, IoCartOutline } from "react-icons/io5";
 import { AiOutlineUser } from "react-icons/ai";
 import { IoIosArrowDown, IoIosArrowForward } from "react-icons/io";
 
-const Header = () => {
+const NavigationBar = () => {
   const [open, setOpen] = useState(false);
 
   const categories = [
@@ -34,8 +34,8 @@ const Header = () => {
   ];
 
   return (
-    <header className="main-header">
-      <div className="top-section">
+    <nav className="nav-bar">
+      <div className="nav-top">
         <div className="logo-container">
           <Link to="/" className="logo-link">
             <button className="menu-btn">
@@ -77,14 +77,14 @@ const Header = () => {
         </div>
       </div>
 
-      <div className="bottom-section">
+      <div className="nav-links">
         <div 
           className="category-wrapper"
           onMouseEnter={() => setOpen(true)}
           onMouseLeave={() =>setOpen(false)}
         >
-         <Link to={"/categories"}> <button className=" all-categories">
-            All Categories <IoIosArrowDown />
+         <Link to={"/products"}> <button className=" all-categories">
+            All Products <IoIosArrowDown />
           </button></Link>
           
           {open && (
@@ -107,8 +107,8 @@ const Header = () => {
           </Link>
         ))}
       </div>
-    </header>
+    </nav>
   );
 };
 
-export default Header;
+export default NavigationBar;

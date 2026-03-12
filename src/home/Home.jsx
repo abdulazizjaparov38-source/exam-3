@@ -1,16 +1,16 @@
 import React from 'react'
-import Carousel from '../components/carousel/Carousel'
-import Banner from '../components/banner/Banner'
-import Cards from '../components/cards/Cards'
-import Brands from '../components/brands/Brands'
+import ImageSlider from '../components/carousel/ImageSlider'
+import InfoBanner from '../components/banner/InfoBanner'
+import DealCards from '../components/cards/DealCards'
+import BrandShowcase from '../components/brands/BrandShowcase'
 
 const Home = () => {
   return (
     <div>
-      <Carousel />
-      <Banner />
-      <Cards />
-      <Brands />
+      <ImageSlider />
+      <InfoBanner />
+      <DealCards />
+      <BrandShowcase />
     </div>
   )
 }

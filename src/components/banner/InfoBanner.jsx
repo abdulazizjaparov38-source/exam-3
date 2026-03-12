@@ -1,8 +1,8 @@
 import React from "react";
-import "./Banner.css";
+import "./InfoBanner.css";
 import { FaBox, FaTrophy, FaCreditCard, FaHeadphones } from "react-icons/fa";
 
-const Banner = () => {
+const InfoBanner = () => {
   return (
     <div className="banner">
 
@@ -42,4 +42,4 @@ const Banner = () => {
   );
 };
 
-export default Banner;
+export default InfoBanner;

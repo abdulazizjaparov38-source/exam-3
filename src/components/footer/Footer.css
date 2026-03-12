@@ -1,22 +1,22 @@
-.footer-container {
-  background-color: black;
-  color: #ffffff;
-  padding: 60px 20px;
+.site-footer {
+  background-color: #222;
+  color: #ddd;
+  padding: 50px 15px;
 }
 
-.footer-content {
-  max-width: 1200px;
+.site-footer-content {
+  max-width: 1100px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
 }
 
 .footer-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 24px;
+  gap: 10px;
+  margin-bottom: 20px;
 }
 
 .logo-icon {
@@ -74,7 +74,7 @@
   letter-spacing: 0.5px;
 }
 
-.footer-links {
+.footer-links, .site-links {
   list-style: none;
   padding: 0;
   margin: 0;

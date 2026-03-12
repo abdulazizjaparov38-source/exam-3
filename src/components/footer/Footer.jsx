@@ -2,7 +2,7 @@ import React from 'react';
 import './Footer.css';
 import { Link } from 'lucide-react';
 
-const Footer = () => {
+const SiteFooter = () => {
   const categories = [
     "Computer & Laptop", "SmartPhone", "Headphone", 
     "Accessories", "Camera & Photo", "TV & Homes"
@@ -20,8 +20,8 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="footer-container">
-      <div className="footer-content">
+    <footer className="site-footer">
+      <div className="site-footer-content">
         
         <div className="footer-section contact-info">
           <div className="footer-logo">
@@ -42,7 +42,7 @@ const Footer = () => {
         </div>
 
         <div className="footer-section">
-          <h3 className="section-title">Top Category</h3>
+          <h3 className="section-title">Top Picks</h3>
           <ul className="footer-links">
             {categories.map((item) => (
               <li >
@@ -85,4 +85,4 @@ const Footer = () => {
   );
 };
 
-export default Footer;
+export default SiteFooter;
